@@ -1,0 +1,477 @@
+{
+  "trade_date": "2026-11-30",
+  "macro": {
+    "S&P 500": {
+      "close": 7297.49,
+      "change_pct": 1.6,
+      "date": "2026-11-27"
+    },
+    "NASDAQ": {
+      "close": 24129.5,
+      "change_pct": 2.31,
+      "date": "2026-11-27"
+    },
+    "다우존스": {
+      "close": 50774.94,
+      "change_pct": 1.18,
+      "date": "2026-11-27"
+    },
+    "필라델피아반도체": {
+      "close": 134.07,
+      "change_pct": 4.76,
+      "date": "2026-11-27"
+    },
+    "원/달러": {
+      "close": 1324.65,
+      "change_pct": -1.41,
+      "date": "2026-11-30"
+    },
+    "달러인덱스": {
+      "close": 104.01,
+      "change_pct": 0.33,
+      "date": "2026-11-27"
+    },
+    "WTI유": {
+      "close": 83.08,
+      "change_pct": -0.72,
+      "date": "2026-11-27"
+    },
+    "금": {
+      "close": 3639.6,
+      "change_pct": 2.94,
+      "date": "2026-11-27"
+    },
+    "구리": {
+      "close": 5.52,
+      "change_pct": 3.56,
+      "date": "2026-11-27"
+    },
+    "천연가스": {
+      "close": 3.49,
+      "change_pct": 6.73,
+      "date": "2026-11-27"
+    },
+    "VIX": {
+      "close": 23.81,
+      "change_pct": -11.16,
+      "date": "2026-11-27"
+    },
+    "미국채10Y": {
+      "close": 4.94,
+      "change_pct": 1.86,
+      "date": "2026-11-27"
+    },
+    "미국채2Y": {
+      "close": 4.78,
+      "change_pct": 0.0,
+      "date": "2026-11-27"
+    },
+    "기술": {
+      "close": 160.15,
+      "change_pct": 2.8,
+      "date": "2026-11-27"
+    },
+    "금융": {
+      "close": 57.16,
+      "change_pct": 1.15,
+      "date": "2026-11-27"
+    },
+    "에너지": {
+      "close": 61.67,
+      "change_pct": 1.26,
+      "date": "2026-11-27"
+    },
+    "헬스케어": {
+      "close": 184.2,
+      "change_pct": 0.28,
+      "date": "2026-11-27"
+    },
+    "산업재": {
+      "close": 165.56,
+      "change_pct": 1.6,
+      "date": "2026-11-27"
+    },
+    "커뮤니케이션": {
+      "close": 107.48,
+      "change_pct": 1.99,
+      "date": "2026-11-27"
+    },
+    "경기소비재": {
+      "close": 119.97,
+      "change_pct": 2.11,
+      "date": "2026-11-27"
+    },
+    "필수소비재": {
+      "close": 92.68,
+      "change_pct": 0.41,
+      "date": "2026-11-27"
+    },
+    "부동산": {
+      "close": 44.14,
+      "change_pct": 0.64,
+      "date": "2026-11-27"
+    },
+    "유틸리티": {
+      "close": 43.73,
+      "change_pct": 0.28,
+      "date": "2026-11-27"
+    },
+    "소재": {
+      "close": 52.15,
+      "change_pct": 1.84,
+      "date": "2026-11-27"
+    },
+    "엔비디아": {
+      "close": 150.49,
+      "change_pct": 0.8,
+      "date": "2026-11-27"
+    },
+    "애플": {
+      "close": 358.54,
+      "change_pct": 0.83,
+      "date": "2026-11-27"
+    },
+    "마이크로소프트": {
+      "close": 492.85,
+      "change_pct": 0.6,
+      "date": "2026-11-27"
+    },
+    "아마존": {
+      "close": 254.12,
+      "change_pct": 3.96,
+      "date": "2026-11-27"
+    },
+    "알파벳": {
+      "close": 272.44,
+      "change_pct": 0.54,
+      "date": "2026-11-27"
+    },
+    "메타": {
+      "close": 628.96,
+      "change_pct": 3.13,
+      "date": "2026-11-27"
+    },
+    "테슬라": {
+      "close": 400.0,
+      "change_pct": 5.22,
+      "date": "2026-11-27"
+    },
+    "러셀2000": {
+      "close": 273.79,
+      "change_pct": 1.83,
+      "date": "2026-11-27"
+    },
+    "나스닥100ETF": {
+      "close": 650.99,
+      "change_pct": 2.69,
+      "date": "2026-11-27"
+    },
+    "가치ETF": {
+      "close": 223.8,
+      "change_pct": 1.25,
+      "date": "2026-11-27"
+    },
+    "닛케이225": {
+      "close": 58711.11,
+      "change_pct": 2.11,
+      "date": "2026-11-27"
+    },
+    "항셍": {
+      "close": 22694.77,
+      "change_pct": 2.11,
+      "date": "2026-11-27"
+    },
+    "상해종합": {
+      "close": 3606.49,
+      "change_pct": 3.73,
+      "date": "2026-11-27"
+    },
+    "독일DAX": {
+      "close": 25441.24,
+      "change_pct": 0.9,
+      "date": "2026-11-27"
+    },
+    "유로스톡스50": {
+      "close": 6089.2,
+      "change_pct": 1.24,
+      "date": "2026-11-27"
+    },
+    "하이일드채권": {
+      "close": 76.61,
+      "change_pct": 0.12,
+      "date": "2026-11-27"
+    },
+    "미장기채20Y+": {
+      "close": 81.27,
+      "change_pct": -1.18,
+      "date": "2026-11-27"
+    }
+  },
+  "market_regime": "불안",
+  "yield_spread": 0.16,
+  "macro_narrative": "전일 미국 증시는 S&P500 +1.60%, 나스닥 +2.31%로 상승 마감. 필라델피아 반도체지수 +4.76%. VIX 23.8 (불안 구간). 장단기 금리차 0.160%p (축소 — 긴축 우려 잔존). 원/달러 1,324.65원 (-1.41%, 원화 강세). 금 3,639.60달러 (+2.94%). 달러인덱스 104.01 (+0.33%). 섹터: 기술(+2.80%) 주도, 헬스케어(+0.28%) 약세. QQQ-VTV 스프레드 +1.44%p → 성장주 우위. HYG +0.12% → 신용 스트레스 안정. Mag7 평균 +2.15% → 대형 기술주 강세. 아시아: 닛케이225 +2.11%, 항셍 +2.11%, 상해종합 +3.73%. 유럽: 독일DAX +0.90%, 유로스톡스50 +1.24%.",
+  "market_breadth": {
+    "total_up": 2022,
+    "total_down": 535,
+    "total_unchanged": 215,
+    "total": 2772,
+    "up_ratio": 72.9
+  },
+  "surges": [
+    {
+      "code": "250930",
+      "name": "예선테크",
+      "market": "KOSDAQ",
+      "industry": "플라스틱제품 제조업",
+      "move_type": "surge",
+      "close": 1543.0,
+      "change_pct": 29.99,
+      "relative_strength": 26.1,
+      "amount_eok": 13.17069925,
+      "hints": [
+        "상한가",
+        "거래량급증"
+      ],
+      "news_count": 5,
+      "news_titles": [
+        "[주식마감] '상장폐지 요건 완화' 기대감에 형지엘리트, 세림B&G, 예선테크, 엘디티 등 관련주 무더기 상한가",
+        "예선테크, 1543원에 장 마감…1~9월 영업흑자 전환",
+        "시총 100억 회사가 '상한가 13번' 찍더니…논란 폭발한 이유",
+        "[특징주] 예선테크, 다시 상한가…급등락 반복에 투자경고 후폭풍 주의",
+        "[오늘의 IR] 달바글로벌ㆍ예선테크ㆍ진코스텍 등"
+      ],
+      "outlook": {
+        "technical": {
+          "rsi_14": 60.97,
+          "macd": 35.2786,
+          "macd_signal": 12.2997,
+          "macd_histogram": 22.9789,
+          "bb_upper": 1586.13,
+          "bb_middle": 1177.4,
+          "bb_lower": 768.67,
+          "bb_position": "상단근접",
+          "ma_5": 1255.8,
+          "ma_20": 1177.4,
+          "ma_60": 1231.57,
+          "ma_trend": "혼조",
+          "volume_ratio": 0.61,
+          "obv_trend": "하락",
+          "rsi_divergence": "하락다이버전스",
+          "signal_summary": "RSI 하락다이버전스 / MACD 골든크로스 진행 / OBV 하락(자금 유출)"
+        },
+        "pattern": {
+          "event_type": "상한가",
+          "sample_count": 15,
+          "avg_return_1d": 8.27,
+          "avg_return_5d": 5.16,
+          "positive_rate_1d": 50.0,
+          "positive_rate_5d": 28.6
+        }
+      }
+    },
+    {
+      "code": "475400",
+      "name": "씨메스로보틱스",
+      "market": "KOSDAQ",
+      "industry": "특수 목적용 기계 제조업",
+      "move_type": "surge",
+      "close": 24150.0,
+      "change_pct": 29.98,
+      "relative_strength": 26.09,
+      "amount_eok": 90.94452055,
+      "hints": [
+        "상한가"
+      ],
+      "news_count": 5,
+      "news_titles": [
+        "씨메스로보틱스, 2만4150원 상한가…누적 매출 200억원",
+        "씨메스로보틱스, 3분기 역대 최대 매출 기록…수익성도 개선",
+        "씨메스, 삼성 자회사 레인보우로보틱스와 휴머노이드 상용화 추진…'로봇 눈·두뇌' 공동 개발",
+        "[모닝 리포트] \"씨메스로보틱스, 로봇 넘어 피지컬AI SW로…내년 흑자전환 기대\"",
+        "사람 손 대신 AI… 씨메스로보틱스, 비정형 물류 자동화 속도"
+      ],
+      "outlook": {
+        "technical": {
+          "rsi_14": 76.98,
+          "macd": 988.5744,
+          "macd_signal": 160.5154,
+          "macd_histogram": 828.0589,
+          "bb_upper": 20565.67,
+          "bb_middle": 16106.5,
+          "bb_lower": 11647.33,
+          "bb_position": "상단돌파",
+          "ma_5": 18956.0,
+          "ma_20": 16106.5,
+          "ma_60": 16657.33,
+          "ma_trend": "혼조",
+          "volume_ratio": 5.63,
+          "obv_trend": "상승",
+          "rsi_divergence": null,
+          "signal_summary": "RSI 과매수 진입 / MACD 골든크로스 진행 / 볼린저 상단돌파(과열) / 거래량 5.6배 폭증 / OBV 상승(자금 유입)"
+        }
+      }
+    },
+    {
+      "code": "093240",
+      "name": "형지엘리트",
+      "market": "KOSPI",
+      "industry": "봉제의복 제조업",
+      "move_type": "surge",
+      "close": 1791.0,
+      "change_pct": 29.97,
+      "relative_strength": 23.76,
+      "amount_eok": 12.67342047,
+      "hints": [
+        "상한가"
+      ],
+      "news_count": 5,
+      "news_titles": [
+        "[특징주] 상폐 위기 기업 '숨통'…형지엘리트·SG글로벌 '上'",
+        "상장폐지 규정 완화에…형지엘리트·한성기업 ‘상한가’",
+        "퇴출 위기 중소형주에 볕 드나…형지엘리트·인디에프 등 4개사 상한가",
+        "코스피 상승률 TOP 3…형지엘리트·SG글로벌 29%대 급등",
+        "[주식마감] '상장폐지 요건 완화' 기대감에 형지엘리트, 세림B&G, 예선테크, 엘디티 등 관련주 무더기 상한가"
+      ],
+      "outlook": {
+        "technical": {
+          "rsi_14": 64.79,
+          "macd": -25.9606,
+          "macd_signal": -61.8206,
+          "macd_histogram": 35.8601,
+          "bb_upper": 1607.18,
+          "bb_middle": 1386.7,
+          "bb_lower": 1166.22,
+          "bb_position": "상단돌파",
+          "ma_5": 1422.6,
+          "ma_20": 1386.7,
+          "ma_60": 1550.15,
+          "ma_trend": "혼조",
+          "volume_ratio": 1.04,
+          "obv_trend": "상승",
+          "rsi_divergence": "상승다이버전스",
+          "signal_summary": "RSI 상승다이버전스 / MACD 골든크로스 진행 / 볼린저 상단돌파(과열) / OBV 상승(자금 유입)"
+        },
+        "pattern": {
+          "event_type": "상한가",
+          "sample_count": 6,
+          "avg_return_1d": -4.55,
+          "avg_return_5d": -17.39,
+          "positive_rate_1d": 60.0,
+          "positive_rate_5d": 20.0
+        }
+      }
+    }
+  ],
+  "plunges": [
+    {
+      "code": "0175C0",
+      "name": "유캐스트",
+      "market": "KOSDAQ",
+      "industry": "통신 및 방송 장비 제조업",
+      "move_type": "plunge",
+      "close": 14020.0,
+      "change_pct": -26.21,
+      "relative_strength": -30.1,
+      "amount_eok": 1921.47414875,
+      "hints": [
+        "거래량급증",
+        "거래대금상위",
+        "시장역행"
+      ],
+      "news_count": 5,
+      "news_titles": [
+        "유캐스트, 코스닥 상장 첫 날 15%대 하락…장 중 27% 넘게 떨어지기도 - 머니투데이",
+        "유캐스트, 코스닥 상장···산업용 5G 특화망·글로벌 방산시장 공략",
+        "[특징주] 유캐스트, 코스닥 신규 상장일 28% 하락(종합)",
+        "증시 훈풍 비켜간 유캐스트, 기존 FI들 성적표는 ‘선방’",
+        "유캐스트 상장 첫날 주가 27% 급락 배경, 남은 보호예수 해제 물량과 재무 리스크는?"
+      ],
+      "outlook": {}
+    },
+    {
+      "code": "331920",
+      "name": "셀레믹스",
+      "market": "KOSDAQ",
+      "industry": "기초 의약물질 제조업",
+      "move_type": "plunge",
+      "close": 4695.0,
+      "change_pct": -15.71,
+      "relative_strength": -19.6,
+      "amount_eok": 13.22515198,
+      "hints": [
+        "시장역행"
+      ],
+      "news_count": 5,
+      "news_titles": [
+        "셀레믹스, 최대주주 100억 증자 참여 앞두고 담보권 실행 위험 부상",
+        "'해제' 공시 셀레믹스 대표 담보주식 질권 묶여 최대주주 위기",
+        "셀레믹스, 글로벌 정밀의료 시장 공략 본격화",
+        "셀레믹스, 미국 임상검사 전문가 김민정 박사 영입…글로벌 임상진단 사업 확대",
+        "InvestingPro 적정가치 분석, 4월 셀레믹스 주가 하락 위험 포착 By Investing.com"
+      ],
+      "outlook": {
+        "technical": {
+          "rsi_14": 34.46,
+          "macd": -1229.766,
+          "macd_signal": -1138.4796,
+          "macd_histogram": -91.2864,
+          "bb_upper": 9558.31,
+          "bb_middle": 6618.5,
+          "bb_lower": 3678.69,
+          "bb_position": "중립",
+          "ma_5": 4769.0,
+          "ma_20": 6618.5,
+          "ma_60": 9602.83,
+          "ma_trend": "역배열",
+          "volume_ratio": 2.7,
+          "obv_trend": "하락",
+          "rsi_divergence": null,
+          "signal_summary": "MACD 데드크로스 진행 / 이평선 역배열(하락추세) / OBV 하락(자금 유출)"
+        }
+      }
+    },
+    {
+      "code": "000490",
+      "name": "대동",
+      "market": "KOSPI",
+      "industry": "특수 목적용 기계 제조업",
+      "move_type": "plunge",
+      "close": 5040.0,
+      "change_pct": -13.25,
+      "relative_strength": -19.46,
+      "amount_eok": 53.77810068,
+      "hints": [
+        "거래량급증",
+        "시장역행"
+      ],
+      "news_count": 5,
+      "news_titles": [
+        "대동, 563억원 유증…450억원 차입금 상환에 쓰고 수익성 강화",
+        "대동, ‘에이마 2026’ 참가…유럽시장 공략",
+        "대동, ‘총 차입금 1조’ 넘자 유증·계열사 매각 나선다",
+        "자회사 상장 지연 후폭풍…'대동' 투자금 줄줄이 반환",
+        "대동, 563억 유상증자…차입 부담 낮추고 운영 재원 확보"
+      ],
+      "outlook": {
+        "technical": {
+          "rsi_14": 31.53,
+          "macd": -500.6831,
+          "macd_signal": -408.3478,
+          "macd_histogram": -92.3353,
+          "bb_upper": 7333.43,
+          "bb_middle": 6077.5,
+          "bb_lower": 4821.57,
+          "bb_position": "하단근접",
+          "ma_5": 5266.0,
+          "ma_20": 6077.5,
+          "ma_60": 7041.0,
+          "ma_trend": "역배열",
+          "volume_ratio": 1.8,
+          "obv_trend": "하락",
+          "rsi_divergence": null,
+          "signal_summary": "MACD 데드크로스 진행 / 이평선 역배열(하락추세) / OBV 하락(자금 유출)"
+        }
+      }
+    }
+  ]
+}
