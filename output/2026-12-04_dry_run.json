@@ -1,0 +1,487 @@
+{
+  "trade_date": "2026-12-04",
+  "macro": {
+    "S&P 500": {
+      "close": 7405.98,
+      "change_pct": 0.06,
+      "date": "2026-12-03"
+    },
+    "NASDAQ": {
+      "close": 24773.02,
+      "change_pct": 0.34,
+      "date": "2026-12-03"
+    },
+    "다우존스": {
+      "close": 51156.87,
+      "change_pct": -0.2,
+      "date": "2026-12-03"
+    },
+    "필라델피아반도체": {
+      "close": 147.3,
+      "change_pct": 4.35,
+      "date": "2026-12-03"
+    },
+    "원/달러": {
+      "close": 1317.72,
+      "change_pct": -0.59,
+      "date": "2026-12-04"
+    },
+    "달러인덱스": {
+      "close": 105.04,
+      "change_pct": 0.19,
+      "date": "2026-12-03"
+    },
+    "WTI유": {
+      "close": 84.36,
+      "change_pct": -3.02,
+      "date": "2026-12-03"
+    },
+    "금": {
+      "close": 3770.9,
+      "change_pct": 2.48,
+      "date": "2026-12-03"
+    },
+    "구리": {
+      "close": 5.62,
+      "change_pct": 0.54,
+      "date": "2026-12-03"
+    },
+    "천연가스": {
+      "close": 3.66,
+      "change_pct": 3.1,
+      "date": "2026-12-03"
+    },
+    "VIX": {
+      "close": 18.46,
+      "change_pct": 0.44,
+      "date": "2026-12-03"
+    },
+    "미국채10Y": {
+      "close": 5.08,
+      "change_pct": 0.0,
+      "date": "2026-12-03"
+    },
+    "기술": {
+      "close": 167.09,
+      "change_pct": 1.84,
+      "date": "2026-12-03"
+    },
+    "금융": {
+      "close": 56.6,
+      "change_pct": -1.07,
+      "date": "2026-12-03"
+    },
+    "에너지": {
+      "close": 62.83,
+      "change_pct": -1.27,
+      "date": "2026-12-03"
+    },
+    "헬스케어": {
+      "close": 182.52,
+      "change_pct": -0.72,
+      "date": "2026-12-03"
+    },
+    "산업재": {
+      "close": 172.3,
+      "change_pct": 0.83,
+      "date": "2026-12-03"
+    },
+    "커뮤니케이션": {
+      "close": 108.63,
+      "change_pct": -1.75,
+      "date": "2026-12-03"
+    },
+    "경기소비재": {
+      "close": 120.77,
+      "change_pct": -0.49,
+      "date": "2026-12-03"
+    },
+    "필수소비재": {
+      "close": 91.7,
+      "change_pct": 0.03,
+      "date": "2026-12-03"
+    },
+    "부동산": {
+      "close": 43.89,
+      "change_pct": 0.23,
+      "date": "2026-12-03"
+    },
+    "유틸리티": {
+      "close": 44.65,
+      "change_pct": 0.34,
+      "date": "2026-12-03"
+    },
+    "소재": {
+      "close": 52.2,
+      "change_pct": 1.24,
+      "date": "2026-12-03"
+    },
+    "엔비디아": {
+      "close": 150.57,
+      "change_pct": -0.76,
+      "date": "2026-12-03"
+    },
+    "애플": {
+      "close": 346.85,
+      "change_pct": -1.17,
+      "date": "2026-12-03"
+    },
+    "마이크로소프트": {
+      "close": 467.11,
+      "change_pct": -1.98,
+      "date": "2026-12-03"
+    },
+    "아마존": {
+      "close": 258.78,
+      "change_pct": -1.41,
+      "date": "2026-12-03"
+    },
+    "알파벳": {
+      "close": 287.74,
+      "change_pct": -0.26,
+      "date": "2026-12-03"
+    },
+    "메타": {
+      "close": 627.51,
+      "change_pct": -2.91,
+      "date": "2026-12-03"
+    },
+    "테슬라": {
+      "close": 424.76,
+      "change_pct": 0.04,
+      "date": "2026-12-03"
+    },
+    "러셀2000": {
+      "close": 276.71,
+      "change_pct": -0.09,
+      "date": "2026-12-03"
+    },
+    "나스닥100ETF": {
+      "close": 672.16,
+      "change_pct": 0.89,
+      "date": "2026-12-03"
+    },
+    "가치ETF": {
+      "close": 225.45,
+      "change_pct": 0.14,
+      "date": "2026-12-03"
+    },
+    "닛케이225": {
+      "close": 61609.9,
+      "change_pct": 1.61,
+      "date": "2026-12-03"
+    },
+    "항셍": {
+      "close": 22536.62,
+      "change_pct": -0.56,
+      "date": "2026-12-03"
+    },
+    "상해종합": {
+      "close": 3664.02,
+      "change_pct": -0.1,
+      "date": "2026-12-03"
+    },
+    "독일DAX": {
+      "close": 25812.68,
+      "change_pct": 0.04,
+      "date": "2026-12-03"
+    },
+    "유로스톡스50": {
+      "close": 6221.01,
+      "change_pct": 0.17,
+      "date": "2026-12-03"
+    },
+    "하이일드채권": {
+      "close": 76.33,
+      "change_pct": 0.0,
+      "date": "2026-12-03"
+    },
+    "미장기채20Y+": {
+      "close": 79.87,
+      "change_pct": 0.09,
+      "date": "2026-12-03"
+    }
+  },
+  "market_regime": "보통",
+  "yield_spread": null,
+  "macro_narrative": "전일 미국 증시는 S&P500 +0.06%, 나스닥 +0.34%로 상승 마감. 필라델피아 반도체지수 +4.35%. VIX 18.5 (보통 구간). 원/달러 1,317.72원 (-0.59%, 원화 강세). 금 3,770.90달러 (+2.48%). 달러인덱스 105.04 (+0.19%). 섹터: 기술(+1.84%) 주도, 커뮤니케이션(-1.75%) 약세. QQQ-VTV 스프레드 +0.75%p → 성장주 우위. HYG +0.00% → 신용 스트레스 안정. Mag7 평균 -1.21% → 대형 기술주 약세. 아시아: 닛케이225 +1.61%, 항셍 -0.56%, 상해종합 -0.10%. 유럽: 독일DAX +0.04%, 유로스톡스50 +0.17%.",
+  "market_breadth": {
+    "total_up": 415,
+    "total_down": 2163,
+    "total_unchanged": 194,
+    "total": 2772,
+    "up_ratio": 15.0
+  },
+  "surges": [
+    {
+      "code": "317120",
+      "name": "라닉스",
+      "market": "KOSDAQ",
+      "industry": "반도체 제조업",
+      "move_type": "surge",
+      "close": 1738.0,
+      "change_pct": 29.99,
+      "relative_strength": 35.91,
+      "amount_eok": 14.17742216,
+      "hints": [
+        "상한가",
+        "시장역행"
+      ],
+      "news_count": 5,
+      "news_titles": [
+        "양자컴·보안주, AI발 보안 위협 우려에 라닉스 상한가·엑스게이트 24% 급등",
+        "\"AI가 암호 뚫는다\" 양자·보안주 급등…엑스게이트·라닉스·파인텍 '上'",
+        "엑스게이트·라닉스 줄줄이 상한가…양자보안주 '들썩'",
+        "[특징주] 라닉스, AI발 암호체계 무력화 우려에 상한가…보안株 동반 강세",
+        "라닉스, 국내 보안·통신 기업과 협력…한국형 양자보안 생태계 구축 추진"
+      ],
+      "outlook": {
+        "technical": {
+          "rsi_14": 74.88,
+          "macd": 40.2719,
+          "macd_signal": -32.9836,
+          "macd_histogram": 73.2555,
+          "bb_upper": 1542.58,
+          "bb_middle": 1187.25,
+          "bb_lower": 831.92,
+          "bb_position": "상단돌파",
+          "ma_5": 1393.6,
+          "ma_20": 1187.25,
+          "ma_60": 1325.92,
+          "ma_trend": "혼조",
+          "volume_ratio": 6.15,
+          "obv_trend": "상승",
+          "rsi_divergence": null,
+          "signal_summary": "RSI 과매수 진입 / MACD 골든크로스 진행 / 볼린저 상단돌파(과열) / 거래량 6.2배 폭증 / OBV 상승(자금 유입)"
+        }
+      }
+    },
+    {
+      "code": "131760",
+      "name": "파인텍",
+      "market": "KOSDAQ",
+      "industry": "특수 목적용 기계 제조업",
+      "move_type": "surge",
+      "close": 1474.0,
+      "change_pct": 29.98,
+      "relative_strength": 35.9,
+      "amount_eok": 14.24823939,
+      "hints": [
+        "상한가",
+        "거래량급증",
+        "시장역행"
+      ],
+      "news_count": 5,
+      "news_titles": [
+        "디스플레이 장비사 파인텍, 조리 로봇 식당 연다",
+        "파인텍, 푸드테크 시장 진출...조리·배송 통합 로봇 매장 '강가옥' 오픈",
+        "파인텍, 로봇 조리·서빙 식당 '강가옥' 오픈…푸드테크 사업 본격화",
+        "파인텍, 조리로봇 기술 적용 상용화 매장 '강가옥' 오픈",
+        "파인텍, 조리·배송 로봇 결합한 '강가옥' 잠실서 개점"
+      ],
+      "outlook": {
+        "technical": {
+          "rsi_14": 78.33,
+          "macd": 44.7117,
+          "macd_signal": -35.0121,
+          "macd_histogram": 79.7238,
+          "bb_upper": 1257.36,
+          "bb_middle": 890.75,
+          "bb_lower": 524.14,
+          "bb_position": "상단돌파",
+          "ma_5": 1164.0,
+          "ma_20": 890.75,
+          "ma_60": 1071.88,
+          "ma_trend": "혼조",
+          "volume_ratio": 5.19,
+          "obv_trend": "상승",
+          "rsi_divergence": null,
+          "signal_summary": "RSI 과매수 진입 / MACD 골든크로스 진행 / 볼린저 상단돌파(과열) / 거래량 5.2배 폭증 / OBV 상승(자금 유입)"
+        },
+        "pattern": {
+          "event_type": "상한가",
+          "sample_count": 7,
+          "avg_return_1d": 9.65,
+          "avg_return_5d": 17.13,
+          "positive_rate_1d": 66.7,
+          "positive_rate_5d": 40.0
+        }
+      }
+    },
+    {
+      "code": "065350",
+      "name": "신성델타테크",
+      "market": "KOSDAQ",
+      "industry": "가정용 기기 제조업",
+      "move_type": "surge",
+      "close": 42500.0,
+      "change_pct": 29.97,
+      "relative_strength": 35.89,
+      "amount_eok": 468.65445725,
+      "hints": [
+        "상한가",
+        "거래량급증",
+        "거래대금상위",
+        "시장역행"
+      ],
+      "news_count": 5,
+      "news_titles": [
+        "AI 로봇이 바꾸는 주거의 미래…신성델타테크 ‘레미’, LH AI 모듈러 홈서 미래 일상 제시",
+        "특징주, 신성델타테크-초전도체 테마 상승세에 23.06% ↑",
+        "[급등락주 짚어보기] 양자보안·초전도체주 무더기 상한가…라닉스ㆍ신성델타테크 등 ↑",
+        "[기업포커스] 제이씨에프테크놀러지·LG CNS·신성델타테크·카나리아헬스, 'AI 모듈러 홈' 사업 공동 추진",
+        "[속보] 초전도체 관련주 오후장서 ‘껑충’…모비스 상한가, 신성델타테크도 강세"
+      ],
+      "outlook": {
+        "technical": {
+          "rsi_14": 75.58,
+          "macd": 1426.6018,
+          "macd_signal": 357.3584,
+          "macd_histogram": 1069.2434,
+          "bb_upper": 37095.1,
+          "bb_middle": 30562.5,
+          "bb_lower": 24029.9,
+          "bb_position": "상단돌파",
+          "ma_5": 34310.0,
+          "ma_20": 30562.5,
+          "ma_60": 30605.83,
+          "ma_trend": "혼조",
+          "volume_ratio": 6.25,
+          "obv_trend": "상승",
+          "rsi_divergence": null,
+          "signal_summary": "RSI 과매수 진입 / MACD 골든크로스 진행 / 볼린저 상단돌파(과열) / 거래량 6.2배 폭증 / OBV 상승(자금 유입)"
+        }
+      }
+    }
+  ],
+  "plunges": [
+    {
+      "code": "0158S0",
+      "name": "엘리스",
+      "market": "KOSDAQ",
+      "industry": "소프트웨어 개발 및 공급업",
+      "move_type": "plunge",
+      "close": 54200.0,
+      "change_pct": -19.35,
+      "relative_strength": -13.43,
+      "amount_eok": 632.7061745,
+      "hints": [
+        "거래량급증",
+        "거래대금상위"
+      ],
+      "news_count": 5,
+      "news_titles": [
+        "젠슨 황, “엘리스 황과 성관계는”…2024년 말~올해 초까지 지속...불륜 기간 공개",
+        "젠슨 황, 美 상원 청문회에서 '中 간첩 의혹' 엘리스 황과 성관계 공식 인정",
+        "\"불륜 스캔들 이후부터 엘리스 황 잠적...미국 정보기관도 몰라\"",
+        "젠슨황 \"엘리스황, 중국 스파이라 믿지 않아‥기밀정보 안줬다\"",
+        "[여의도 투자본부 2부] 엘리스 vs 케이엠더블유 vs 루닛 vs 대주전자재료, 공략법은?"
+      ],
+      "outlook": {
+        "technical": {
+          "rsi_14": 60.24,
+          "macd": null,
+          "macd_signal": null,
+          "macd_histogram": null,
+          "bb_upper": 73761.43,
+          "bb_middle": 55707.5,
+          "bb_lower": 37653.57,
+          "bb_position": "중립",
+          "ma_5": 57820.0,
+          "ma_20": 55707.5,
+          "ma_60": null,
+          "ma_trend": null,
+          "volume_ratio": 1.33,
+          "obv_trend": "상승",
+          "rsi_divergence": "하락다이버전스",
+          "signal_summary": "RSI 하락다이버전스 / OBV 상승(자금 유입)"
+        }
+      }
+    },
+    {
+      "code": "003520",
+      "name": "영진약품",
+      "market": "KOSPI",
+      "industry": "의약품 제조업",
+      "move_type": "plunge",
+      "close": 601.0,
+      "change_pct": -18.45,
+      "relative_strength": -13.44,
+      "amount_eok": 25.09389409,
+      "hints": [
+        "거래량급증"
+      ],
+      "news_count": 5,
+      "news_titles": [
+        "영진약품, 관리종목 지정 후 거래재개 첫날 16% 급락",
+        "관리종목 지정에 고개 숙인 영진약품 대표… \"주주님 죄송합니다\"",
+        "[특징주] 영진약품 주가, 거래 재개 첫날 16%대 급락",
+        "[IB토마토]영진약품, KT&G가 들여온 약에…252억 '소송 청구서'",
+        "[THE COMPASS] 영진약품, 전주공장 헐값 매각에 자본잠식 25% ‘비상’"
+      ],
+      "outlook": {
+        "technical": {
+          "rsi_14": 21.34,
+          "macd": -60.9897,
+          "macd_signal": -57.7541,
+          "macd_histogram": -3.2357,
+          "bb_upper": 857.22,
+          "bb_middle": 760.75,
+          "bb_lower": 664.28,
+          "bb_position": "하단이탈",
+          "ma_5": 705.4,
+          "ma_20": 760.75,
+          "ma_60": 925.63,
+          "ma_trend": "역배열",
+          "volume_ratio": 6.27,
+          "obv_trend": "하락",
+          "rsi_divergence": null,
+          "signal_summary": "RSI 과매도 구간 / MACD 데드크로스 진행 / 볼린저 하단이탈(급락 과잉) / 이평선 역배열(하락추세) / 거래량 6.3배 폭증 / OBV 하락(자금 유출)"
+        }
+      }
+    },
+    {
+      "code": "950160",
+      "name": "코오롱티슈진",
+      "market": "KOSDAQ",
+      "industry": "기초 의약물질 제조업",
+      "move_type": "plunge",
+      "close": 12680.0,
+      "change_pct": -18.14,
+      "relative_strength": -12.22,
+      "amount_eok": 392.98843175,
+      "hints": [
+        "거래량급증",
+        "거래대금상위"
+      ],
+      "news_count": 5,
+      "news_titles": [
+        "[ET특징주]코오롱티슈진, 美 임상 3상 결과 앞두고 하락세",
+        "코오롱티슈진, 바이오 인력 29명→8명…TG-C 3상 관건",
+        "[특징주] 코오롱티슈진, 美 임상 결과 불확실성에 15% 급락",
+        "코오롱티슈진 TG-C 임상 3상 결과 발표 임박…실패 땐 존립 위기",
+        "코오롱티슈진 14% 급락…TG-C 임상 결과 앞두고 '살얼음판'[종목NOW]"
+      ],
+      "outlook": {
+        "technical": {
+          "rsi_14": 42.67,
+          "macd": 241.1533,
+          "macd_signal": 19.9384,
+          "macd_histogram": 221.2149,
+          "bb_upper": 17374.33,
+          "bb_middle": 13639.5,
+          "bb_lower": 9904.67,
+          "bb_position": "중립",
+          "ma_5": 15246.0,
+          "ma_20": 13639.5,
+          "ma_60": 14806.33,
+          "ma_trend": "혼조",
+          "volume_ratio": 3.57,
+          "obv_trend": "하락",
+          "rsi_divergence": null,
+          "signal_summary": "MACD 골든크로스 진행 / 거래량 3.6배 폭증 / OBV 하락(자금 유출)"
+        }
+      }
+    }
+  ]
+}
