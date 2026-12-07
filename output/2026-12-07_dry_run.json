@@ -1,0 +1,472 @@
+{
+  "trade_date": "2026-12-07",
+  "macro": {
+    "S&P 500": {
+      "close": 7297.07,
+      "change_pct": -1.47,
+      "date": "2026-12-04"
+    },
+    "NASDAQ": {
+      "close": 24186.78,
+      "change_pct": -2.37,
+      "date": "2026-12-04"
+    },
+    "다우존스": {
+      "close": 50760.79,
+      "change_pct": -0.77,
+      "date": "2026-12-04"
+    },
+    "필라델피아반도체": {
+      "close": 137.6,
+      "change_pct": -6.59,
+      "date": "2026-12-04"
+    },
+    "원/달러": {
+      "close": 1312.54,
+      "change_pct": -0.29,
+      "date": "2026-12-07"
+    },
+    "달러인덱스": {
+      "close": 104.9,
+      "change_pct": -0.13,
+      "date": "2026-12-04"
+    },
+    "WTI유": {
+      "close": 83.15,
+      "change_pct": -1.43,
+      "date": "2026-12-04"
+    },
+    "금": {
+      "close": 3783.3,
+      "change_pct": 0.33,
+      "date": "2026-12-04"
+    },
+    "구리": {
+      "close": 5.58,
+      "change_pct": -0.71,
+      "date": "2026-12-04"
+    },
+    "천연가스": {
+      "close": 3.58,
+      "change_pct": -2.19,
+      "date": "2026-12-04"
+    },
+    "VIX": {
+      "close": 21.67,
+      "change_pct": 17.39,
+      "date": "2026-12-04"
+    },
+    "미국채10Y": {
+      "close": 5.02,
+      "change_pct": -1.18,
+      "date": "2026-12-04"
+    },
+    "기술": {
+      "close": 160.81,
+      "change_pct": -3.76,
+      "date": "2026-12-04"
+    },
+    "금융": {
+      "close": 56.45,
+      "change_pct": -0.27,
+      "date": "2026-12-04"
+    },
+    "에너지": {
+      "close": 62.91,
+      "change_pct": 0.13,
+      "date": "2026-12-04"
+    },
+    "헬스케어": {
+      "close": 185.38,
+      "change_pct": 1.57,
+      "date": "2026-12-04"
+    },
+    "산업재": {
+      "close": 170.65,
+      "change_pct": -0.96,
+      "date": "2026-12-04"
+    },
+    "커뮤니케이션": {
+      "close": 108.03,
+      "change_pct": -0.55,
+      "date": "2026-12-04"
+    },
+    "경기소비재": {
+      "close": 119.95,
+      "change_pct": -0.68,
+      "date": "2026-12-04"
+    },
+    "필수소비재": {
+      "close": 92.62,
+      "change_pct": 1.0,
+      "date": "2026-12-04"
+    },
+    "부동산": {
+      "close": 44.36,
+      "change_pct": 1.07,
+      "date": "2026-12-04"
+    },
+    "유틸리티": {
+      "close": 44.41,
+      "change_pct": -0.54,
+      "date": "2026-12-04"
+    },
+    "소재": {
+      "close": 52.59,
+      "change_pct": 0.75,
+      "date": "2026-12-04"
+    },
+    "엔비디아": {
+      "close": 138.81,
+      "change_pct": -7.81,
+      "date": "2026-12-04"
+    },
+    "애플": {
+      "close": 345.87,
+      "change_pct": -0.28,
+      "date": "2026-12-04"
+    },
+    "마이크로소프트": {
+      "close": 450.0,
+      "change_pct": -3.66,
+      "date": "2026-12-04"
+    },
+    "아마존": {
+      "close": 254.52,
+      "change_pct": -1.65,
+      "date": "2026-12-04"
+    },
+    "알파벳": {
+      "close": 281.75,
+      "change_pct": -2.08,
+      "date": "2026-12-04"
+    },
+    "메타": {
+      "close": 625.7,
+      "change_pct": -0.29,
+      "date": "2026-12-04"
+    },
+    "테슬라": {
+      "close": 410.65,
+      "change_pct": -3.32,
+      "date": "2026-12-04"
+    },
+    "러셀2000": {
+      "close": 275.8,
+      "change_pct": -0.33,
+      "date": "2026-12-04"
+    },
+    "나스닥100ETF": {
+      "close": 654.41,
+      "change_pct": -2.64,
+      "date": "2026-12-04"
+    },
+    "가치ETF": {
+      "close": 225.45,
+      "change_pct": 0.0,
+      "date": "2026-12-04"
+    },
+    "닛케이225": {
+      "close": 59944.73,
+      "change_pct": -2.7,
+      "date": "2026-12-04"
+    },
+    "항셍": {
+      "close": 22272.52,
+      "change_pct": -1.17,
+      "date": "2026-12-04"
+    },
+    "상해종합": {
+      "close": 3618.69,
+      "change_pct": -1.24,
+      "date": "2026-12-04"
+    },
+    "독일DAX": {
+      "close": 25917.05,
+      "change_pct": 0.4,
+      "date": "2026-12-04"
+    },
+    "유로스톡스50": {
+      "close": 6201.54,
+      "change_pct": -0.31,
+      "date": "2026-12-04"
+    },
+    "하이일드채권": {
+      "close": 76.35,
+      "change_pct": 0.03,
+      "date": "2026-12-04"
+    },
+    "미장기채20Y+": {
+      "close": 80.51,
+      "change_pct": 0.8,
+      "date": "2026-12-04"
+    }
+  },
+  "market_regime": "불안",
+  "yield_spread": null,
+  "macro_narrative": "전일 미국 증시는 S&P500 -1.47%, 나스닥 -2.37%로 하락 마감. 필라델피아 반도체지수 -6.59%. VIX 21.7 (불안 구간). 원/달러 1,312.54원 (-0.29%, 원화 강세). 금 3,783.30달러 (+0.33%). 달러인덱스 104.90 (-0.13%). 섹터: 헬스케어(+1.57%) 주도, 기술(-3.76%) 약세. QQQ-VTV 스프레드 -2.64%p → 가치주 우위. HYG +0.03% → 신용 스트레스 안정. Mag7 평균 -2.73% → 대형 기술주 약세. 아시아: 닛케이225 -2.70%, 항셍 -1.17%, 상해종합 -1.24%. 유럽: 독일DAX +0.40%, 유로스톡스50 -0.31%.",
+  "market_breadth": {
+    "total_up": 1408,
+    "total_down": 1141,
+    "total_unchanged": 223,
+    "total": 2772,
+    "up_ratio": 50.8
+  },
+  "surges": [
+    {
+      "code": "170790",
+      "name": "파이오링크",
+      "market": "KOSDAQ",
+      "industry": "통신 및 방송 장비 제조업",
+      "move_type": "surge",
+      "close": 16640.0,
+      "change_pct": 30.0,
+      "relative_strength": 30.58,
+      "amount_eok": 257.4674924,
+      "hints": [
+        "상한가",
+        "거래량급증",
+        "거래대금상위"
+      ],
+      "news_count": 5,
+      "news_titles": [
+        "파이오링크-망고부스트, ’AI 팩토리 보안’ 협력 나서",
+        "파이오링크-망고부스트, AI 인프라 보안 패키지 공동 개발",
+        "파이오링크·망고부스트, AI 팩토리 보안 시장 공동 공략",
+        "파이오링크·망고부스트, 'AI 팩토리 보안' 맞손",
+        "파이오링크-망고부스트, AI 인프라 보안 시장 공략 나선다…기술 결합 MOU 체결"
+      ],
+      "outlook": {
+        "technical": {
+          "rsi_14": 87.1,
+          "macd": 1325.3124,
+          "macd_signal": 892.6303,
+          "macd_histogram": 432.6822,
+          "bb_upper": 14649.18,
+          "bb_middle": 11075.5,
+          "bb_lower": 7501.82,
+          "bb_position": "상단돌파",
+          "ma_5": 13508.0,
+          "ma_20": 11075.5,
+          "ma_60": 9337.83,
+          "ma_trend": "정배열",
+          "volume_ratio": 8.97,
+          "obv_trend": "상승",
+          "rsi_divergence": null,
+          "signal_summary": "RSI 극과매수(단기 과열) / MACD 골든크로스 진행 / 볼린저 상단돌파(과열) / 이평선 정배열(상승추세) / 거래량 9.0배 폭증 / OBV 상승(자금 유입)"
+        }
+      }
+    },
+    {
+      "code": "263860",
+      "name": "지니언스",
+      "market": "KOSDAQ",
+      "industry": "소프트웨어 개발 및 공급업",
+      "move_type": "surge",
+      "close": 70700.0,
+      "change_pct": 29.96,
+      "relative_strength": 30.54,
+      "amount_eok": 3742.724235,
+      "hints": [
+        "상한가",
+        "거래량급증",
+        "거래대금상위"
+      ],
+      "news_count": 5,
+      "news_titles": [
+        "코스닥 '하락'...엑스게이트·지니언스·한국정보인증 '껑충'",
+        "[상한가 종목] 지니언스-아톤 이어 휴네시온 등 마감",
+        "지니언스, 83억원 규모 교환청구권 행사",
+        "보안주 일제히 상한가…파이오링크·지니언스 급등 [특징주]",
+        "지니언스, 교환청구 37만2000주…발행주식총수 대비 4.10%"
+      ],
+      "outlook": {
+        "technical": {
+          "rsi_14": 85.63,
+          "macd": 8277.8199,
+          "macd_signal": 5852.164,
+          "macd_histogram": 2425.6559,
+          "bb_upper": 61094.38,
+          "bb_middle": 40620.0,
+          "bb_lower": 20145.62,
+          "bb_position": "상단돌파",
+          "ma_5": 54380.0,
+          "ma_20": 40620.0,
+          "ma_60": 27751.83,
+          "ma_trend": "정배열",
+          "volume_ratio": 1.41,
+          "obv_trend": "상승",
+          "rsi_divergence": null,
+          "signal_summary": "RSI 극과매수(단기 과열) / MACD 골든크로스 진행 / 볼린저 상단돌파(과열) / 이평선 정배열(상승추세) / OBV 상승(자금 유입)"
+        }
+      }
+    },
+    {
+      "code": "053300",
+      "name": "한국정보인증",
+      "market": "KOSDAQ",
+      "industry": "소프트웨어 개발 및 공급업",
+      "move_type": "surge",
+      "close": 10940.0,
+      "change_pct": 29.93,
+      "relative_strength": 30.51,
+      "amount_eok": 2847.9765159,
+      "hints": [
+        "상한가",
+        "거래량급증",
+        "거래대금상위"
+      ],
+      "news_count": 5,
+      "news_titles": [
+        "한국정보인증 주가 장중 상한가, 잇단 해킹 사고에 보안주 강세",
+        "'암호체계 불안'에 보안주 또 급등…한국정보인증 28%↑[핫종목]",
+        "[특징주] AI發 암호체계 위협에 한국정보인증 상한가",
+        "한국정보인증, 공동인증서용 ‘양자내성암호’ 솔루션 상용화",
+        "[장중수급포착] 한국정보인증, 외국인/기관 동시 순매수… 주가 +29.93%"
+      ],
+      "outlook": {
+        "technical": {
+          "rsi_14": 88.01,
+          "macd": 793.9736,
+          "macd_signal": 334.7631,
+          "macd_histogram": 459.2105,
+          "bb_upper": 8684.59,
+          "bb_middle": 6021.0,
+          "bb_lower": 3357.41,
+          "bb_position": "상단돌파",
+          "ma_5": 7622.0,
+          "ma_20": 6021.0,
+          "ma_60": 5438.5,
+          "ma_trend": "정배열",
+          "volume_ratio": 11.48,
+          "obv_trend": "상승",
+          "rsi_divergence": null,
+          "signal_summary": "RSI 극과매수(단기 과열) / MACD 골든크로스 진행 / 볼린저 상단돌파(과열) / 이평선 정배열(상승추세) / 거래량 11.5배 폭증 / OBV 상승(자금 유입)"
+        }
+      }
+    }
+  ],
+  "plunges": [
+    {
+      "code": "373200",
+      "name": "엑스플러스",
+      "market": "KOSDAQ",
+      "industry": "그외 기타 제품 제조업",
+      "move_type": "plunge",
+      "close": 1190.0,
+      "change_pct": -26.13,
+      "relative_strength": -25.55,
+      "amount_eok": 25.06776542,
+      "hints": [
+        "거래량급증"
+      ],
+      "news_count": 5,
+      "news_titles": [
+        "엑스플러스 10%이상주주 엑스페릭스, 소유 특정증권등 수량 89만2190주 증가…소유 비율 0.84%p 하락",
+        "엑스플러스, 엑스페릭스 특정증권 12,521,735주 보유… 지분율 39.80%",
+        "엑스플러스 子 에그코스메틱, '아워리' 첫 오프라인 팝업스토어 운영",
+        "변태웅, 엑스플러스 지분 6.15%→4.97%",
+        "엑스페릭스 등, 엑스플러스 CB·BW 매수로 지분 42.13%로 확대"
+      ],
+      "outlook": {
+        "technical": {
+          "rsi_14": 19.46,
+          "macd": -225.4177,
+          "macd_signal": -133.3144,
+          "macd_histogram": -92.1033,
+          "bb_upper": 2866.71,
+          "bb_middle": 2120.25,
+          "bb_lower": 1373.79,
+          "bb_position": "하단이탈",
+          "ma_5": 1685.4,
+          "ma_20": 2120.25,
+          "ma_60": 2186.92,
+          "ma_trend": "역배열",
+          "volume_ratio": 9.82,
+          "obv_trend": "하락",
+          "rsi_divergence": null,
+          "signal_summary": "RSI 극과매도(반등 가능성) / MACD 데드크로스 진행 / 볼린저 하단이탈(급락 과잉) / 이평선 역배열(하락추세) / 거래량 9.8배 폭증 / OBV 하락(자금 유출)"
+        }
+      }
+    },
+    {
+      "code": "271160",
+      "name": "하나에어로",
+      "market": "KOSDAQ",
+      "industry": "항공기,우주선 및 부품 제조업",
+      "move_type": "plunge",
+      "close": 7040.0,
+      "change_pct": -16.09,
+      "relative_strength": -15.51,
+      "amount_eok": 565.32650225,
+      "hints": [
+        "거래량급증",
+        "거래대금상위"
+      ],
+      "news_count": 0,
+      "news_titles": [],
+      "outlook": {
+        "technical": {
+          "rsi_14": null,
+          "macd": null,
+          "macd_signal": null,
+          "macd_histogram": null,
+          "bb_upper": null,
+          "bb_middle": null,
+          "bb_lower": null,
+          "bb_position": null,
+          "ma_5": 7302.0,
+          "ma_20": null,
+          "ma_60": null,
+          "ma_trend": null,
+          "volume_ratio": null,
+          "obv_trend": "상승",
+          "rsi_divergence": null,
+          "signal_summary": "OBV 상승(자금 유입)"
+        }
+      }
+    },
+    {
+      "code": "402490",
+      "name": "그린리소스",
+      "market": "KOSDAQ",
+      "industry": "반도체 제조업",
+      "move_type": "plunge",
+      "close": 5340.0,
+      "change_pct": -12.75,
+      "relative_strength": -12.17,
+      "amount_eok": 41.8614028,
+      "hints": [
+        "거래량급증"
+      ],
+      "news_count": 5,
+      "news_titles": [
+        "그린리소스(402490) : 씽크풀",
+        "[마감분석] 그린리소스, 17.92% 상승하며 6,120원 마감",
+        "오전 이슈 [반도체] : 그린리소스, 티이엠씨, 브이엠, 아스플로, 엑시콘",
+        "[특징주] 그린리소스, 美 필라델피아 반도체 급등·초전도체 테마 1위 질주 속 6,450원 돌파",
+        "그린리소스 6120원…3분기 영업이익 7억원"
+      ],
+      "outlook": {
+        "technical": {
+          "rsi_14": 57.68,
+          "macd": 9.9919,
+          "macd_signal": -239.8107,
+          "macd_histogram": 249.8025,
+          "bb_upper": 5635.28,
+          "bb_middle": 4549.75,
+          "bb_lower": 3464.22,
+          "bb_position": "상단근접",
+          "ma_5": 5291.0,
+          "ma_20": 4549.75,
+          "ma_60": 5738.08,
+          "ma_trend": "혼조",
+          "volume_ratio": 2.32,
+          "obv_trend": "상승",
+          "rsi_divergence": null,
+          "signal_summary": "MACD 골든크로스 진행 / OBV 상승(자금 유입)"
+        }
+      }
+    }
+  ]
+}
