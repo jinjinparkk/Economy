@@ -1,0 +1,737 @@
+{
+  "trade_date": "2026-12-11",
+  "macro": {
+    "S&P 500": {
+      "Close": 7046.57,
+      "ChangePct": -2.91,
+      "Change": -211.5
+    },
+    "NASDAQ": {
+      "Close": 23334.34,
+      "ChangePct": -3.03,
+      "Change": -729.04
+    },
+    "다우존스": {
+      "Close": 49148.59,
+      "ChangePct": -3.13,
+      "Change": -1586.58
+    },
+    "필라델피아반도체": {
+      "Close": 128.74,
+      "ChangePct": -5.02,
+      "Change": -6.81
+    },
+    "원/달러": {
+      "Close": 1317.1,
+      "ChangePct": -0.01,
+      "Change": -0.16
+    },
+    "달러인덱스": {
+      "Close": 105.67,
+      "ChangePct": 0.97,
+      "Change": 1.02
+    },
+    "WTI유": {
+      "Close": 81.91,
+      "ChangePct": -0.12,
+      "Change": -0.1
+    },
+    "금": {
+      "Close": 3745.8,
+      "ChangePct": -1.47,
+      "Change": -56.0
+    },
+    "구리": {
+      "Close": 5.47,
+      "ChangePct": -1.97,
+      "Change": -0.11
+    },
+    "천연가스": {
+      "Close": 3.97,
+      "ChangePct": 8.77,
+      "Change": 0.32
+    },
+    "VIX": {
+      "Close": 26.23,
+      "ChangePct": 26.53,
+      "Change": 5.5
+    },
+    "미국채10Y": {
+      "Close": 4.93,
+      "ChangePct": -0.2,
+      "Change": -0.01
+    },
+    "기술": {
+      "Close": 154.2,
+      "ChangePct": -4.15,
+      "Change": -6.67
+    },
+    "금융": {
+      "Close": 54.67,
+      "ChangePct": -2.72,
+      "Change": -1.53
+    },
+    "에너지": {
+      "Close": 61.79,
+      "ChangePct": -1.64,
+      "Change": -1.03
+    },
+    "헬스케어": {
+      "Close": 179.64,
+      "ChangePct": -2.27,
+      "Change": -4.17
+    },
+    "산업재": {
+      "Close": 162.46,
+      "ChangePct": -3.63,
+      "Change": -6.12
+    },
+    "커뮤니케이션": {
+      "Close": 109.53,
+      "ChangePct": -1.63,
+      "Change": -1.81
+    },
+    "경기소비재": {
+      "Close": 114.36,
+      "ChangePct": -2.01,
+      "Change": -2.35
+    },
+    "필수소비재": {
+      "Close": 89.91,
+      "ChangePct": -1.62,
+      "Change": -1.48
+    },
+    "부동산": {
+      "Close": 43.37,
+      "ChangePct": -1.88,
+      "Change": -0.83
+    },
+    "유틸리티": {
+      "Close": 42.88,
+      "ChangePct": -1.92,
+      "Change": -0.84
+    },
+    "소재": {
+      "Close": 49.75,
+      "ChangePct": -3.92,
+      "Change": -2.03
+    },
+    "엔비디아": {
+      "Close": 125.57,
+      "ChangePct": -5.46,
+      "Change": -7.25
+    },
+    "애플": {
+      "Close": 341.43,
+      "ChangePct": -3.08,
+      "Change": -10.84
+    },
+    "마이크로소프트": {
+      "Close": 441.6,
+      "ChangePct": -3.56,
+      "Change": -16.29
+    },
+    "아마존": {
+      "Close": 249.89,
+      "ChangePct": -2.97,
+      "Change": -7.66
+    },
+    "알파벳": {
+      "Close": 268.34,
+      "ChangePct": -3.68,
+      "Change": -10.25
+    },
+    "메타": {
+      "Close": 649.34,
+      "ChangePct": -0.28,
+      "Change": -1.83
+    },
+    "테슬라": {
+      "Close": 347.87,
+      "ChangePct": -0.33,
+      "Change": -1.15
+    },
+    "러셀2000": {
+      "Close": 264.13,
+      "ChangePct": -3.05,
+      "Change": -8.31
+    },
+    "나스닥100ETF": {
+      "Close": 632.6,
+      "ChangePct": -3.23,
+      "Change": -21.09
+    },
+    "가치ETF": {
+      "Close": 218.57,
+      "ChangePct": -2.51,
+      "Change": -5.63
+    },
+    "닛케이225": {
+      "Close": 59814.04,
+      "ChangePct": 0.77,
+      "Change": 459.05
+    },
+    "항셍": {
+      "Close": 22424.43,
+      "ChangePct": -0.08,
+      "Change": -18.86
+    },
+    "상해종합": {
+      "Close": 3652.71,
+      "ChangePct": 0.49,
+      "Change": 17.64
+    },
+    "독일DAX": {
+      "Close": 25605.05,
+      "ChangePct": -1.43,
+      "Change": -370.21
+    },
+    "유로스톡스50": {
+      "Close": 6120.96,
+      "ChangePct": -1.44,
+      "Change": -89.34
+    },
+    "하이일드채권": {
+      "Close": 75.95,
+      "ChangePct": -0.51,
+      "Change": -0.39
+    },
+    "미장기채20Y+": {
+      "Close": 81.55,
+      "ChangePct": 0.59,
+      "Change": 0.48
+    },
+    "_market_regime": "불안",
+    "_sector_top_bottom": [
+      "필수소비재(-1.62%)",
+      "기술(-4.15%)"
+    ],
+    "_growth_value_ratio": -0.72,
+    "_credit_stress": "주의",
+    "_mag7_avg": -2.77
+  },
+  "macro_narrative": "전일 미국 증시는 S&P500 -2.91%, 나스닥 -3.03%로 하락 마감. 필라델피아 반도체지수 -5.02%. VIX 26.2 (불안 구간). 원/달러 1,317.10원 (-0.01%, 원화 강세). 금 3,745.80달러 (-1.47%). 달러인덱스 105.67 (+0.97%). 섹터: 필수소비재(-1.62%) 주도, 기술(-4.15%) 약세. QQQ-VTV 스프레드 -0.72%p → 가치주 우위. HYG -0.51% → 신용 스트레스 주의. Mag7 평균 -2.77% → 대형 기술주 약세. 아시아: 닛케이225 +0.77%, 항셍 -0.08%, 상해종합 +0.49%. 유럽: 독일DAX -1.43%, 유로스톡스50 -1.44%.",
+  "market_regime": "불안",
+  "yield_spread": null,
+  "us_news": [
+    "[BBC] 미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다",
+    "[뉴스웍스] 미국 증시 폭락 여파…日 닛케이 3.76% 급락",
+    "[베이비타임즈] 미국 증시 3% 안팎 하락에 코스피 4% 이상 급락 '외국인-기관 쌍매도'",
+    "[뉴스핌] [GAM] 월가가 본 미국 증시 '검은 목요일'...11인의 진단",
+    "[연합뉴스] 대만 증시 또 5%대 급락…TSMC는 4.7% 빠져",
+    "[연합뉴스] 뉴욕증시, 기술주 강세에 일제히 상승…나스닥 0.8%↑",
+    "[조선일보] 뉴욕증시, 장 막판 낙폭 만회… 나스닥 1.5% 하락 딛고 상승 마감",
+    "[뉴시스] [속보] 뉴욕증시, 금리 인상 여파에 일제 하락…나스닥 3%↓",
+    "[서울신문] [서울데이터랩] 미 뉴욕증시 급락 마감…다우 3.13%↓·나스닥 3.03%↓",
+    "[뉴스1] [속보] 뉴욕증시 급락…AI 투자·추가 긴축 우려에 나스닥 3.03%↓"
+  ],
+  "sectors": {
+    "기술": {
+      "Close": 154.2,
+      "ChangePct": -4.15
+    },
+    "금융": {
+      "Close": 54.67,
+      "ChangePct": -2.72
+    },
+    "에너지": {
+      "Close": 61.79,
+      "ChangePct": -1.64
+    },
+    "헬스케어": {
+      "Close": 179.64,
+      "ChangePct": -2.27
+    },
+    "산업재": {
+      "Close": 162.46,
+      "ChangePct": -3.63
+    },
+    "커뮤니케이션": {
+      "Close": 109.53,
+      "ChangePct": -1.63
+    },
+    "경기소비재": {
+      "Close": 114.36,
+      "ChangePct": -2.01
+    },
+    "필수소비재": {
+      "Close": 89.91,
+      "ChangePct": -1.62
+    },
+    "부동산": {
+      "Close": 43.37,
+      "ChangePct": -1.88
+    },
+    "유틸리티": {
+      "Close": 42.88,
+      "ChangePct": -1.92
+    },
+    "소재": {
+      "Close": 49.75,
+      "ChangePct": -3.92
+    }
+  },
+  "mega_caps": {
+    "엔비디아": {
+      "Close": 125.57,
+      "ChangePct": -5.46
+    },
+    "애플": {
+      "Close": 341.43,
+      "ChangePct": -3.08
+    },
+    "마이크로소프트": {
+      "Close": 441.6,
+      "ChangePct": -3.56
+    },
+    "아마존": {
+      "Close": 249.89,
+      "ChangePct": -2.97
+    },
+    "알파벳": {
+      "Close": 268.34,
+      "ChangePct": -3.68
+    },
+    "메타": {
+      "Close": 649.34,
+      "ChangePct": -0.28
+    },
+    "테슬라": {
+      "Close": 347.87,
+      "ChangePct": -0.33
+    }
+  },
+  "style_signals": {
+    "growth_value_ratio": -0.72,
+    "items": {
+      "러셀2000": {
+        "ChangePct": -3.05
+      },
+      "나스닥100ETF": {
+        "ChangePct": -3.23
+      },
+      "가치ETF": {
+        "ChangePct": -2.51
+      }
+    }
+  },
+  "asia_indices": {
+    "닛케이225": {
+      "Close": 59814.04,
+      "ChangePct": 0.77
+    },
+    "항셍": {
+      "Close": 22424.43,
+      "ChangePct": -0.08
+    },
+    "상해종합": {
+      "Close": 3652.71,
+      "ChangePct": 0.49
+    }
+  },
+  "europe_indices": {
+    "독일DAX": {
+      "Close": 25605.05,
+      "ChangePct": -1.43
+    },
+    "유로스톡스50": {
+      "Close": 6120.96,
+      "ChangePct": -1.44
+    }
+  },
+  "credit_signals": {
+    "stress": "주의",
+    "items": {
+      "하이일드채권": {
+        "ChangePct": -0.51
+      },
+      "미장기채20Y+": {
+        "ChangePct": 0.59
+      }
+    }
+  },
+  "econ_calendar": [
+    {
+      "date": "2026-12-11",
+      "time": "",
+      "event": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다",
+      "importance": "상",
+      "previous": "",
+      "consensus": "",
+      "headlines": [
+        "[네이버페이 머니스토리] 12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "time": "",
+      "event": "다음주 한국·미국 증시 주요 일정｜미국 고용보고서·한국 CPI·마벨·크레도 AI 반도체 실적 주목",
+      "importance": "상",
+      "previous": "",
+      "consensus": "",
+      "headlines": [
+        "[네이버 프리미엄콘텐츠] 다음주 한국·미국 증시 주요 일정｜미국 고용보고서·한국 CPI·마벨·크레도 AI 반도체 실적 주목"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "time": "",
+      "event": "美 7월 CPI에 쏠린 눈…\"둔화 시 코스피 반등 계기될 수도\"",
+      "importance": "상",
+      "previous": "",
+      "consensus": "",
+      "headlines": [
+        "[연합뉴스] 美 7월 CPI에 쏠린 눈…\"둔화 시 코스피 반등 계기될 수도\""
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "time": "",
+      "event": "[외환-주간] 고용 서프라이즈도 버틴 1,350원…美 CPI로 시선 이동",
+      "importance": "상",
+      "previous": "",
+      "consensus": "",
+      "headlines": [
+        "[연합인포맥스] [외환-주간] 고용 서프라이즈도 버틴 1,350원…美 CPI로 시선 이동"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "time": "",
+      "event": "美 10월 소매판매 0.2%↑…\"물가 상승에 소비 약화 징후\"",
+      "importance": "중",
+      "previous": "",
+      "consensus": "",
+      "headlines": [
+        "[연합뉴스] 美 10월 소매판매 0.2%↑…\"물가 상승에 소비 약화 징후\""
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "time": "",
+      "event": "美 10월 소매판매 0.2% 증가…자동차·가구 부진에 증가세 둔화",
+      "importance": "중",
+      "previous": "",
+      "consensus": "",
+      "headlines": [
+        "[조선일보] 美 10월 소매판매 0.2% 증가…자동차·가구 부진에 증가세 둔화"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "time": "",
+      "event": "美 신규 실업수당 청구 19만3천건…저채용·저해고 지속",
+      "importance": "중",
+      "previous": "",
+      "consensus": "",
+      "headlines": [
+        "[연합뉴스] 美 신규 실업수당 청구 19만3천건…저채용·저해고 지속"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "time": "",
+      "event": "오늘의 외환시장: 주요 경제지표 발표 앞두고 미 달러화 21개월 만에 최고치 경신",
+      "importance": "하",
+      "previous": "",
+      "consensus": "",
+      "headlines": [
+        "[www.tmgm.com] 오늘의 외환시장: 주요 경제지표 발표 앞두고 미 달러화 21개월 만에 최고치 경신"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "time": "",
+      "event": "오늘 글로벌 경제지표와 일정",
+      "importance": "하",
+      "previous": "",
+      "consensus": "",
+      "headlines": [
+        "[연합인포맥스] 오늘 글로벌 경제지표와 일정"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "time": "",
+      "event": "최고의 경제 지표, 체감 경기는 최악인 이유",
+      "importance": "하",
+      "previous": "",
+      "consensus": "",
+      "headlines": [
+        "[데일리바이트(DAILY BYTE)] 최고의 경제 지표, 체감 경기는 최악인 이유"
+      ]
+    }
+  ],
+  "global_issues": [
+    {
+      "topic": "SpaceX IPO",
+      "category": "IPO",
+      "kr_impact": "SpaceX 지분 보유 VC·우주항공 부품주 직접 수혜",
+      "kr_stocks_positive": [
+        "미래에셋벤처투자",
+        "아주IB투자",
+        "한화에어로스페이스",
+        "쎄트렉아이",
+        "AP위성"
+      ],
+      "kr_stocks_negative": [],
+      "headlines": [
+        "Musk Says Tesla Is Worth “1,000 Times” Its IPO Value. With the SpaceX Deal Dead, Here’s What It Must Earn"
+      ]
+    },
+    {
+      "topic": "Fed 금리 인하",
+      "category": "통화정책",
+      "kr_impact": "금리 인하 → 성장주·부동산·리츠 수혜, 은행 순이자마진 축소",
+      "kr_stocks_positive": [
+        "카카오",
+        "네이버",
+        "NAVER",
+        "맥쿼리인프라",
+        "SK리츠"
+      ],
+      "kr_stocks_negative": [
+        "KB금융",
+        "신한지주",
+        "하나금융지주"
+      ],
+      "headlines": [
+        "트럼프, 연준 금리인상 맹비난… “강한 미국 경제 죽이려 해” 워시 의장까지 직격"
+      ]
+    },
+    {
+      "topic": "미중 무역갈등",
+      "category": "무역",
+      "kr_impact": "반도체·디스플레이 수출주 타격, 내수주 상대 수혜",
+      "kr_stocks_positive": [
+        "이마트",
+        "CJ제일제당",
+        "오리온"
+      ],
+      "kr_stocks_negative": [
+        "삼성전자",
+        "SK하이닉스",
+        "LG디스플레이"
+      ],
+      "headlines": [
+        "미중 정상회담 앞두고 트럼프, 관세 휴전 연장 예고…반도체 갈등은 여전",
+        "트럼프 “미중 무역휴전 연장할 것”",
+        "트럼프, 시진핑 만남 앞두고 \"미중 무역휴전 연장될것\""
+      ]
+    },
+    {
+      "topic": "AI 반도체 투자",
+      "category": "기술",
+      "kr_impact": "HBM·AI 가속기 수요 확대 → 반도체·장비주 직접 수혜",
+      "kr_stocks_positive": [
+        "SK하이닉스",
+        "삼성전자",
+        "한미반도체",
+        "리노공업",
+        "ISC"
+      ],
+      "kr_stocks_negative": [],
+      "headlines": [
+        "AI 투자 불안에 반도체 고점 우려"
+      ]
+    },
+    {
+      "topic": "일본 엔화 정책",
+      "category": "통화정책",
+      "kr_impact": "엔캐리 청산 → 외국인 매도 압력, 원화 약세 시 수출주 반사 수혜",
+      "kr_stocks_positive": [
+        "현대차",
+        "기아",
+        "삼성전자"
+      ],
+      "kr_stocks_negative": [
+        "대한항공",
+        "신세계",
+        "호텔신라"
+      ],
+      "headlines": [
+        "일본은행, 기준금리 1.5%로 인상 추진…31년 만에 최고 수준 By 알파경제 alphabiz",
+        "일본은행 기준금리 1.5% 인상 초읽기",
+        "수출 호조로 ‘원화만 강세’…엔화와 엇갈린 환율 향방 [이슈가 머니]"
+      ]
+    },
+    {
+      "topic": "유가 지정학 리스크",
+      "category": "지정학",
+      "kr_impact": "유가 급등 → 정유·방산 수혜, 항공·운송 피해",
+      "kr_stocks_positive": [
+        "SK이노베이션",
+        "S-Oil",
+        "한화에어로스페이스",
+        "LIG넥스원"
+      ],
+      "kr_stocks_negative": [
+        "대한항공",
+        "제주항공",
+        "CJ대한통운"
+      ],
+      "headlines": [
+        "국제유가 5% 급락…중동 긴장 완화 기대 속 IEA 공급 전망 하향",
+        "중동 긴장에 브렌트유 '상승'…WTI는 공급 과잉 우려에 '하락'",
+        "이스라엘, 아이젠코트號 출범…중동분쟁 변곡점 맞나"
+      ]
+    },
+    {
+      "topic": "미국 관세/IRA 정책",
+      "category": "정치",
+      "kr_impact": "IRA 수혜 축소 시 2차전지 피해, 관세 확대 시 방산주 수혜",
+      "kr_stocks_positive": [
+        "한화에어로스페이스",
+        "현대로템",
+        "LIG넥스원"
+      ],
+      "kr_stocks_negative": [
+        "LG에너지솔루션",
+        "삼성SDI",
+        "에코프로비엠"
+      ],
+      "headlines": [
+        "트럼프, 중국과 관세 충돌 피한다…미·중 무역 휴전 추가 연장 예고"
+      ]
+    },
+    {
+      "topic": "글로벌 은행 리스크",
+      "category": "금융",
+      "kr_impact": "금융주 동반 하락, 안전자산(금·채권 ETF) 수혜",
+      "kr_stocks_positive": [
+        "KODEX 골드선물",
+        "TIGER 미국채10년선물"
+      ],
+      "kr_stocks_negative": [
+        "KB금융",
+        "신한지주",
+        "하나금융지주",
+        "우리금융지주"
+      ],
+      "headlines": [
+        "“237조원 들고 韓증시 떠났다”...금융위기 때보다 거센 ‘外人 엑소더스’",
+        "금융위기 때의 5배…외국인 주식자금 237조원 빠졌다",
+        "美, 은행 자본규제 대폭 개편…손실 대비 자본 부담 낮춘다"
+      ]
+    },
+    {
+      "topic": "2차전지 공급망",
+      "category": "산업",
+      "kr_impact": "글로벌 EV 확산 → 배터리·소재·장비주 직접 수혜",
+      "kr_stocks_positive": [
+        "LG에너지솔루션",
+        "삼성SDI",
+        "에코프로비엠",
+        "포스코퓨처엠",
+        "엘앤에프"
+      ],
+      "kr_stocks_negative": [],
+      "headlines": [
+        "중국外 전기차 배터리 시장서 LG엔솔-CATL '박빙 경쟁' 계속",
+        "시노펙스, 전기차 배터리용 FPCB 모듈 첫 양산 출하"
+      ]
+    },
+    {
+      "topic": "로봇/자율주행",
+      "category": "기술",
+      "kr_impact": "로봇·자율주행 부품주 수혜",
+      "kr_stocks_positive": [
+        "삼성전자",
+        "레인보우로보틱스",
+        "두산로보틱스",
+        "현대차",
+        "모트렉스"
+      ],
+      "kr_stocks_negative": [],
+      "headlines": [
+        "자동차 전문 견적, 가격비교 NO.1 플랫폼"
+      ]
+    }
+  ],
+  "theme_connections": [
+    {
+      "trigger": "필라델피아반도체 -5.02%",
+      "theme": "반도체 약세",
+      "kr_sectors": [
+        "반도체"
+      ],
+      "kr_stocks": [
+        "삼성전자",
+        "SK하이닉스",
+        "한미반도체"
+      ],
+      "direction": "피해"
+    },
+    {
+      "trigger": "금 -1.47%",
+      "theme": "금 가격 하락",
+      "kr_sectors": [
+        "귀금속"
+      ],
+      "kr_stocks": [
+        "고려아연",
+        "풍산"
+      ],
+      "direction": "피해"
+    },
+    {
+      "trigger": "기술 -4.15%",
+      "theme": "미국 기술주 약세",
+      "kr_sectors": [
+        "IT/소프트웨어"
+      ],
+      "kr_stocks": [
+        "네이버",
+        "카카오",
+        "삼성SDS"
+      ],
+      "direction": "피해"
+    },
+    {
+      "trigger": "VIX +26.53%",
+      "theme": "공포 지수 급등",
+      "kr_sectors": [
+        "인버스ETF",
+        "안전자산"
+      ],
+      "kr_stocks": [
+        "KODEX 인버스",
+        "TIGER 금은선물"
+      ],
+      "direction": "수혜"
+    }
+  ],
+  "flow": {
+    "trade_date": "2026-12-10",
+    "kospi_flow": {
+      "foreign_net": 0,
+      "institution_net": 0,
+      "individual_net": 0,
+      "foreign_consecutive": 0
+    },
+    "kosdaq_flow": {
+      "foreign_net": 0,
+      "institution_net": 0,
+      "individual_net": 0,
+      "foreign_consecutive": 0
+    },
+    "foreign_top_buy": [],
+    "foreign_top_sell": [],
+    "institution_top_buy": []
+  },
+  "earnings": {},
+  "sentiment": {
+    "score": 32.7,
+    "label": "공포",
+    "components": {
+      "VIX": 20.9,
+      "시장_폭": 0.0,
+      "금리_스프레드": 50.0,
+      "신용_스프레드": 49.7,
+      "모멘텀": 50.0,
+      "RSI_분포": 50.0
+    },
+    "prev_score": null,
+    "change": null
+  }
+}
